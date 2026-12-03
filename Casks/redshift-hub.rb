@@ -1,6 +1,6 @@
 cask "redshift-hub" do
-  version "1.29.0"
-  sha256 "e8c5c25e9b30fe2b53a95f607bd9a3fed3d1d2b9ff9b9ad88d3bc8afdee8b417"
+  version "1.29.1"
+  sha256 "1cb71c07a91c42c56968720e545eb77d39a0562196ba7fc419aefaab4cb66f8b"
 
   url "https://www.redshifthub.com/releases/RedshiftHub-#{version}.dmg"
   name "Redshift Hub"
